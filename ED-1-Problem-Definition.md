@@ -71,11 +71,11 @@ Based on the information gathered through interaction with client, initial surve
 
 1.3 ESTABLISH FUNCTIONS
 1. The machine will be able for fold one piece of clothing at one time.
-2. It should push out the cloth after folding.
+2. It should dispense the cloth.
 3. Indication for completion of folding cloth. 
 
 
-|Problem definition version 1.3: Design a cloth folding machine which is user friendly, cost efficient, maintains cleanliness & less time consuming. Cost of the machine should not exceed 5000/-. It also should not weigh more than 4kg,  As we have to submit the project by the end of the semester , we have to deliver the machine within the span of 3 months, It should fold cloth and push it out after folding, It should have mobility and it also should indicate the work completed.|
+|Problem definition version 1.3: Design a cloth folding machine which is user friendly, cost efficient, maintains cleanliness & less time consuming. Cost of the machine should not exceed 5000/-. It also should not weigh more than 4kg,  As we have to submit the project by the end of the semester , we have to deliver the machine within the span of 3 months, It should fold cloth and dispense after folding, It should have mobility and it also should indicate the work completed.|
 |----|
 
 
