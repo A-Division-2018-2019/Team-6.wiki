@@ -1,6 +1,6 @@
-1. Designers: Adarsh Shet, Aditya Bhandari, Abhinav Deshmukh, Abhishek.
-2. Clients: Shop owners.
-3. Users: Common People. 
+1. Designers : Adarsh Shet, Aditya Bhandari, Abhinav Deshmukh, Abhishek.
+2. Clients   : Shop owners.
+3. Users     : Common People. 
 
 |QUESTIONS SUCH AS	|THIS QUESTION HELPS THE DESIGNER AS|
 |--------|-------|
