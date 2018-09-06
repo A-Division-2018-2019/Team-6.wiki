@@ -2,7 +2,7 @@
 2. Clients   : Shop owners.
 3. Users     : Common People. 
 
-|QUESTIONS SUCH AS	|THIS QUESTION HELPS THE DESIGNER AS|
+| QUESTIONS SUCH AS	| THIS QUESTION HELPS THE DESIGNER AS|
 |--------|-------|
 |1. Purpose of using it |Establish client’s objectives|
 |2. How much can it cost?|	
@@ -27,7 +27,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 |The shopkeepers are engaged in entertaining customers.|The machine should fold clothes automatically        |
 
 
-1.1	IDENTIFY CLIENT’S OBJECTIVES
+## 1.1	IDENTIFY CLIENT’S OBJECTIVES
 
 |SL. NO|	OBJECTIVES|
 |---|-----|
@@ -35,10 +35,10 @@ Obtain the information through basic survey and customer interaction and arrive 
 |2.	|It should be affordable.|
 |3.	|Should consume less time.|
 |4.	|It should be convenient for shop keepers as well as housewives.|
-|5.	 | Should be clean (i.e. it shouldn’t make clothes dirty).|
+|5.     | Should be clean (i.e. it shouldn’t make clothes dirty).|
 
 
-1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
+## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
 
 |OBJECTIVES	|USER FRIENDLY|	COST EFFICIENT	|CLEANLINESS	|SCORE|
 |-----|---|---|---|---|
@@ -58,7 +58,7 @@ Based on the information gathered through interaction with client, initial surve
 |------|
 
 
-1.3 IDENTIFY THE CONSTRAINTS
+## 1.3 IDENTIFY THE CONSTRAINTS
 1. The size of the machine should not be too large so that it would not occupy too much space in the room, but large enough to fold a typical sized piece of clothing.
 2. Minimum of 1 cloth folded at a time.
 3. Cost of the machine 5000/-.
@@ -69,7 +69,7 @@ Based on the information gathered through interaction with client, initial surve
 |Problem definition version 1.2: Design a cloth folding machine which is user friendly, cost efficient, maintains cleanliness and less time consuming. Cost of the machine should not be more than 5000/-, and it should not weigh more than 4kg, As we have to submit the project by the end of the semester,we have to deliver machine within 3 months,|  
 |----|
 
-1.3 ESTABLISH FUNCTIONS
+## 1.3 ESTABLISH FUNCTIONS
 1. The machine will be able for fold one piece of clothing at one time.
 2. It should dispense the cloth.
 3. Indication for completion of folding cloth. 
