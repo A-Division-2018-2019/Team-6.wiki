@@ -1,4 +1,4 @@
-1. Designers: Adarsh Shet, Aditya Bhandari, Abhinav, Abhishek.
+1. Designers: Adarsh Shet, Aditya Bhandari, Abhinav Deshmukh, Abhishek.
 2. Clients: Shop owners.
 3. Users: Common People. 
 
@@ -40,11 +40,11 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
 
-|OBJECTIVES	|USER FRIENDLY|	COST EFFICIENT	|CLEANLINESS	|TIME CONSUMPTION|SCORE|
-|-----|---|---|---|---|---|
-|USER FRIENDLY|	-----	|0	|1	|1|2|
-|COST EFFECTIVE	|1	|-----	|0	|0|1|
-|CLEANLINESS	|0	|1	|-----	|0|1|
+|OBJECTIVES	|USER FRIENDLY|	COST EFFICIENT	|CLEANLINESS	|SCORE|
+|-----|---|---|---|---|
+|USER FRIENDLY|	-----	|0	|1	|1|
+|COST EFFECTIVE	|1	|-----	|0	|1|
+|CLEANLINESS	|0	|1	|-----	|1|
 
 
 Rank the objectives in order of decreasing value of importance and the list is 
