@@ -42,7 +42,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 |OBJECTIVES	|USER FRIENDLY|	COST EFFICIENT	|CLEANLINESS	|SCORE|
 |-----|---|---|---|---|
-|USER FRIENDLY|	-----	|0	|1	|1|
+|USER FRIENDLY|	-----	|1	|1	|2|
 |COST EFFECTIVE	|1	|-----	|0	|1|
 |CLEANLINESS	|0	|1	|-----	|1|
 
