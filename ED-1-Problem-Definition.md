@@ -40,12 +40,12 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 ## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
 
-|OBJECTIVES	|USER FRIENDLY|	COST EFFICIENT	|CLEANLINESS	|SCORE|
-|-----|---|---|---|---|
-|USER FRIENDLY|	-----	|1	|1	|2|
-|COST EFFECTIVE	|1	|-----	|0	|1|
-|CLEANLINESS	|0	|1	|-----	|1|
-
+|OBJECTIVES	|USER FRIENDLY|	COST EFFICIENT	|CLEANLINESS | LESS HUMAN EFFORT	|SCORE|
+|-----|---|---|---|---|------|
+|USER FRIENDLY|	-----	|1	|1 | 0|2|
+|COST EFFECTIVE	|1	|-----	|0 | 0 	|1|
+|CLEANLINESS	|0	|1	|-----| 0	|1|
+|LESS HUMAN EFFORT| 1 |0  | 1 |----|2|
 
 Rank the objectives in order of decreasing value of importance and the list is 
 1. User friendly
