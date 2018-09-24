@@ -51,10 +51,11 @@ Rank the objectives in order of decreasing value of importance and the list is
 1. User friendly
 2. Cost effective 
 3. Cleanliness of the cloth
+4. less human effort
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated 1.1 the problem definition is formulated as follows 
 
-|Problem definition version 1.1: Design a cloth folding machine which is user friendly, cost efficient, maintains cleanliness and takes less time to do work.|
+|Problem definition version 1.1: Design a cloth folding machine which is user friendly, cost efficient, maintains cleanliness and takes less time to do work, and it should take less human effort.|
 |------|
 
 
@@ -66,7 +67,7 @@ Based on the information gathered through interaction with client, initial surve
 5. It folds the cloth between the age group of 1-3 years.
 
 
-|Problem definition version 1.2: Design a cloth folding machine which is user friendly, cost efficient, maintains cleanliness and less time consuming. Cost of the machine should not be more than 5000/-, and it should not weigh more than 4kg, As we have to submit the project by the end of the semester,we have to deliver machine within 3 months,|  
+|Problem definition version 1.2: Design a cloth folding machine which is user friendly, cost efficient, maintains cleanliness and less time consuming, and it should take less human effort. Cost of the machine should not be more than 5000/-, and it should not weigh more than 4kg, As we have to submit the project by the end of the semester,we have to deliver machine within 3 months.|  
 |----|
 
 ## 1.3 ESTABLISH FUNCTIONS
@@ -75,7 +76,7 @@ Based on the information gathered through interaction with client, initial surve
 3. Indication for completion of folding cloth. 
 
 
-|Problem definition version 1.3: Design a cloth folding machine which is user friendly, cost efficient, maintains cleanliness & less time consuming. Cost of the machine should not exceed 5000/-. It also should not weigh more than 4kg,  As we have to submit the project by the end of the semester , we have to deliver the machine within the span of 3 months, It should fold cloth and dispense after folding, It should have mobility and it also should indicate the work completed.|
+|Problem definition version 1.3: Design a cloth folding machine which is user friendly, cost efficient, maintains cleanliness & less time consuming, and it should take less human effort. Cost of the machine should not exceed 5000/-. It also should not weigh more than 4kg,  As we have to submit the project by the end of the semester , we have to deliver the machine within the span of 3 months, It should fold cloth and dispense after folding, It should have mobility and it also should indicate the work completed.|
 |----|
 
 
