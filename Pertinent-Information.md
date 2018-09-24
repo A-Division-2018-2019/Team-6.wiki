@@ -26,11 +26,17 @@ https://user-images.githubusercontent.com/42742333/45937114-f17bd380-bfda-11e8-9
 
 LIST OF COMPONENTS AND SUB COMPONENTS:
 •	Gears
+
 •	Hard card sheets
+
 •	Steel plates
+
 •	Metal Rods
+
 •	Clips
+
 •	Rotating Handle
+
 •	Chains
 
 https://user-images.githubusercontent.com/42742333/45937166-72d36600-bfdb-11e8-96c8-ffbe0649b3d5.png
