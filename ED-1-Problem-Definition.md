@@ -49,9 +49,10 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 Rank the objectives in order of decreasing value of importance and the list is 
 1. User friendly
-2. Cost effective 
-3. Cleanliness of the cloth
-4. less human effort
+2. less human effort
+3. Cost effective 
+4. Cleanliness of the cloth
+
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated 1.1 the problem definition is formulated as follows 
 
