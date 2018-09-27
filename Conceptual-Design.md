@@ -13,3 +13,13 @@ https://user-images.githubusercontent.com/42526751/46134461-8d6a4100-c260-11e8-8
 CONCEPT 4
 
 https://user-images.githubusercontent.com/42526751/46134484-9ce98a00-c260-11e8-91cf-7216c752dad0.jpg
+
+|SL.No.|OBJECTIVES|WEIGHTAGE|
+|---|---|---|
+|1|User Friendly|6|
+|2|Cost Effective|4|
+|3|Cleanliness of the cloth|2|
+|4|Less human effort|3|
+
+PUGB CHART
+
